@@ -38,9 +38,13 @@ kyty_emulator.exe --game "C:\path\to\game"
 | --- | --- |
 | <img src="docs/screenshots/ps5-03.png" width="400" alt="PS5 emulator screenshot 3"> | <img src="docs/screenshots/ps5-04.png" width="400" alt="PS5 emulator screenshot 4"> |
 
-| SILENT HILL: The Short Message | Cat Quest III (3D game) |
+| SILENT HILL: The Short Message | Cat Quest III |
 | --- | --- |
 | <img src="docs/screenshots/ps5-05.png" width="400" alt="PS5 emulator screenshot 5"> | <img src="docs/screenshots/ps5-06.png" width="400" alt="PS5 emulator screenshot 6"> |
+
+| PowerWash Simulator | PAC-MAN WORLD |
+| --- | --- |
+| <img src="docs/screenshots/ps5-07.png" width="400" alt="PS5 emulator screenshot 7"> | <img src="docs/screenshots/ps5-08.png" width="400" alt="PS5 emulator screenshot 8"> |
 
 Full-size screenshot files are available in [docs/screenshots](docs/screenshots).
 
