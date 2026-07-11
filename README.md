@@ -1,6 +1,6 @@
 # KytyPS5
 
-KytyPS5 is a PlayStation 5 emulator. The project is still in an early stage of development, so compatibility is limited and behavior can change quickly between builds.
+KytyPS5 is a PlayStation 5 compatibility layer. The project is still in an early stage of development, so compatibility is limited and behavior may change quickly between builds.
 
 **Current builds are for Windows only. Linux support is coming soon.**
 
