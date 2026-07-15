@@ -1,6 +1,30 @@
 {
     "PPSA02929": {
-        "comment": "",
-        "status": "InGame"
+        "comment": "Dreaming Sarah — boots and reaches in-game. Minor graphical issues reported.",
+        "status": "Ingame"
+    },
+    "PPSA04264": {
+        "comment": "Grand Theft Auto V — boots, being tracked by developer.",
+        "status": "Ingame"
+    },
+    "PPSA06328": {
+        "comment": "Arkanoid - Eternal Battle — reported working by community.",
+        "status": "Ingame"
+    },
+    "PPSA03541": {
+        "comment": "EA UFC 5 — reported as not starting. Needs investigation.",
+        "status": "Nothing"
+    },
+    "PPSA03174": {
+        "comment": "Astria Ascending — status unknown. Needs testing.",
+        "status": "Untested"
+    },
+    "PPSA09682": {
+        "comment": "Hotline Miami — reported, status unknown. Needs testing.",
+        "status": "Untested"
+    },
+    "PPSA19639": {
+        "comment": "Game unknown — reported as bug. Needs identification.",
+        "status": "Untested"
     }
 }
